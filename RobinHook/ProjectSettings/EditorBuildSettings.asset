@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Levels/1.unity
+    guid: 3bd63530df91a8d419c5cf27ea78614b
+  - enabled: 1
+    path: Assets/Scenes/Levels/2.unity
+    guid: 8727ab280cb9e5d4bb2e60f7af2a2536
+  - enabled: 1
+    path: Assets/Scenes/Levels/3.unity
+    guid: 4a48d23f2a506ee45b945c13700a649f
+  - enabled: 1
+    path: Assets/Scenes/Levels/4.unity
+    guid: a0eddffa2a41aec4f8d2e53d00899b73
+  - enabled: 1
+    path: Assets/Scenes/Levels/5.unity
+    guid: cc82089b6214de543bd82f6c7f24b2c1
+  - enabled: 1
+    path: Assets/Scenes/Levels/6.unity
+    guid: d9490462dd7af604baf8231d83a7ffeb
+  - enabled: 1
+    path: Assets/Scenes/Levels/7.unity
+    guid: d8c7ceabcaf034646b1e85bba3366037
+  - enabled: 1
+    path: Assets/Scenes/Levels/8.unity
+    guid: 0d47074dce54b074e906e05c0d2e4fe3
+  - enabled: 1
+    path: Assets/Scenes/Levels/9.unity
+    guid: d95fca92e6b2c27469a6db72ac7beee3
+  - enabled: 1
+    path: Assets/Scenes/Levels/10.unity
+    guid: 636ae57d0deac4b419fbbe2df2908667
+  - enabled: 1
+    path: Assets/Scenes/Levels/11.unity
+    guid: bf97a54b149cf764a8baeb78f46cbb5f
+  - enabled: 1
+    path: Assets/Scenes/Levels/12.unity
+    guid: 5c301f19d34736241a97660bb4298bf1
+  - enabled: 1
+    path: Assets/Scenes/Levels/13.unity
+    guid: e720eeb1c6f762c4e9622d5d9d6e201e
+  - enabled: 1
+    path: Assets/Scenes/Levels/14.unity
+    guid: 40fe0f2d8e479b54b83b96e6800cabf6
+  - enabled: 1
+    path: Assets/Scenes/Levels/15.unity
+    guid: 6b8877f58c6bd954f99564550b03cb6d
+  - enabled: 1
+    path: Assets/Scenes/Levels/16.unity
+    guid: faef2a5025ca072459f6407009bcd2d9
+  - enabled: 1
+    path: Assets/Scenes/Levels/17.unity
+    guid: 8b915039ed79b324cbc772bcd2dcd36d
+  - enabled: 1
+    path: Assets/Scenes/Levels/18.unity
+    guid: daa63831d9813aa49a6a8abd87046524
+  - enabled: 1
+    path: Assets/Scenes/Levels/19.unity
+    guid: 996a854cd5e503845838c7679855149c
+  - enabled: 1
+    path: Assets/Scenes/Levels/20.unity
+    guid: 92ccc1994be03444e85deca2f44be160
+  - enabled: 1
+    path: Assets/Scenes/Levels/21.unity
+    guid: f2ff7158f77ef1a4dbe640f07a8e1d03
+  - enabled: 1
+    path: Assets/Scenes/Levels/22.unity
+    guid: f0fbe00028d493b4889ba9f903da66f0
+  - enabled: 1
+    path: Assets/Scenes/Levels/23.unity
+    guid: 457bf4ffe64ca984bbd029dff9a27956
+  - enabled: 1
+    path: Assets/Scenes/Levels/24.unity
+    guid: 39abcf5a2fe95e74994c20c5ebbe1fff
+  - enabled: 1
+    path: Assets/Scenes/Levels/25.unity
+    guid: 95b2f36c3779ff64987238f16e2bb585
+  - enabled: 1
+    path: Assets/Scenes/Levels/26.unity
+    guid: 020c7f35d927245478ed37d43beb62d5
+  - enabled: 1
+    path: Assets/Scenes/Levels/27.unity
+    guid: 030ae3b8a6d6a0d4ca46962ce00848ba
+  - enabled: 1
+    path: Assets/Scenes/Levels/28.unity
+    guid: d3eb354de56ba1f49b04b0f8f39d91bb
+  - enabled: 1
+    path: Assets/Scenes/Levels/29.unity
+    guid: 9ecf4b4ee66cc4f41a1d291c14c1ef1a
+  - enabled: 1
+    path: Assets/Scenes/Levels/30.unity
+    guid: fe0bbe7df02f4bd4b8d205caea285e07
+  - enabled: 1
+    path: Assets/Scenes/Levels/31.unity
+    guid: 6020446166dd99b4a9d8b30c084aa2c2
+  - enabled: 1
+    path: Assets/Scenes/Levels/32.unity
+    guid: 52ba8bea621c2eb4cb5c62382f56a337
+  - enabled: 1
+    path: Assets/Scenes/Levels/33.unity
+    guid: c9771f818fd839844b1365603104cbee
+  - enabled: 1
+    path: Assets/Scenes/Levels/34.unity
+    guid: 81b558b61ef25a8488cb13c999a025c4
+  - enabled: 1
+    path: Assets/Scenes/Levels/35.unity
+    guid: 5a1c0f0b5655a574db77fdec646bb1dd
+  - enabled: 1
+    path: Assets/Scenes/Levels/36.unity
+    guid: 660485a08a057f440a5e3660fbaa805d
+  - enabled: 1
+    path: Assets/Scenes/Levels/37.unity
+    guid: d9df95cf8c138244882d61eb3bbf312a
+  - enabled: 1
+    path: Assets/Scenes/Levels/38.unity
+    guid: 0bb9ae5a886df64459c1e9fc0147faf1
+  - enabled: 1
+    path: Assets/Scenes/Levels/39.unity
+    guid: 5959c8559f93d5f499d5b23de8aeb6f0
+  - enabled: 1
+    path: Assets/Scenes/Levels/40.unity
+    guid: 3e13121305c916242bad34fa83a70801
+  - enabled: 1
+    path: Assets/Scenes/Levels/41.unity
+    guid: 497d0f761d492ee41aed203f46c9eabd
+  - enabled: 1
+    path: Assets/Scenes/Levels/42.unity
+    guid: 75666f96c94f0804ea2699b24930ec55
+  - enabled: 1
+    path: Assets/Scenes/Levels/43.unity
+    guid: 20c5de74a3bf2b54189b99b27ee7a359
+  - enabled: 1
+    path: Assets/Scenes/Levels/44.unity
+    guid: 02f7f89ac6af0874da754ca1d237359e
+  - enabled: 1
+    path: Assets/Scenes/Levels/45.unity
+    guid: 3604e0ff9bd87124aaf498c283560c29
+  - enabled: 1
+    path: Assets/Scenes/Levels/46.unity
+    guid: ed1ba9c66bbedaa46a6e374be134c818
+  - enabled: 1
+    path: Assets/Scenes/Levels/47.unity
+    guid: 48f494256c7aed84586cf14880ae97e5
+  - enabled: 1
+    path: Assets/Scenes/Levels/48.unity
+    guid: 15eeed51a3f4ea246ac4475d8ed72d3a
+  - enabled: 1
+    path: Assets/Scenes/Levels/49.unity
+    guid: 33dd9781a62871e47b8eea042166992f
+  - enabled: 1
+    path: Assets/Scenes/Levels/50.unity
+    guid: 581d7cdf639aef04f859dac13bae931f
+  m_configObjects: {}
