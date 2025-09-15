@@ -1,5 +1,5 @@
-﻿using UnityEngine.UI;
-using UnityEngine;
+﻿using UnityEngine;
+using TMPro; // sekarang dikenali
 
 public class UIManager : MonoBehaviour
 {
@@ -8,8 +8,8 @@ public class UIManager : MonoBehaviour
     public GameObject pausePanel;
     public GameObject gamePanel;
     public GameObject themesPanel;
-    public Text currentLevel;
-    public Text nextLevel;
+    public TMP_Text currentLevel;
+    public TMP_Text nextLevel;
 
     [Header("Character Unlock")]
     public GameObject unlockPanel;
@@ -31,42 +31,38 @@ public class UIManager : MonoBehaviour
     public void Pause()
     {
         pausePanel.SetActive(true);
-
         Time.timeScale = 0;
     }
 
     public void Resume()
     {
         pausePanel.SetActive(false);
-
         Time.timeScale = 1;
     }
 
-    public void OpenThemes ()
+    public void OpenThemes()
     {
         pausePanel.SetActive(false);
         gamePanel.SetActive(false);
         themesPanel.SetActive(true);
     }
 
-    public void CloseThemes ()
+    public void CloseThemes()
     {
         pausePanel.SetActive(true);
         gamePanel.SetActive(true);
         themesPanel.SetActive(false);
     }
 
-    public void SetSound ()
+    public void SetSound()
     {
         if (PlayerPrefs.GetString("sound", "true") == "true")
         {
             PlayerPrefs.SetString("sound", "false");
-            //soundButton.image.sprite = soundOff;
         }
         else
         {
             PlayerPrefs.SetString("sound", "true");
-            //soundButton.image.sprite = soundOn;
         }
     }
 }
