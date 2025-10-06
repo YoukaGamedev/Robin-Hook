@@ -45,12 +45,12 @@ public class Player : MonoBehaviour
         FindClosestNode();
         RopeActions();
 
-        animator.SetFloat("velocityY", rigidbody2D.velocity.y);
+        animator.SetFloat("velocityY", rigidbody2D.linearVelocity.y);
 
         if (stopHorizontal)
         {
-            Vector2 newVelocity = new Vector2 (0, rigidbody2D.velocity.y);
-            rigidbody2D.velocity = Vector2.Lerp(rigidbody2D.velocity, newVelocity, 0.05f);
+            Vector2 newVelocity = new Vector2 (0, rigidbody2D.linearVelocity.y);
+            rigidbody2D.linearVelocity = Vector2.Lerp(rigidbody2D.linearVelocity, newVelocity, 0.05f);
         }
     }
 
@@ -187,7 +187,7 @@ public class Player : MonoBehaviour
 
         if (collision.gameObject.tag == "Bounce Platform")
         {
-            rigidbody2D.velocity = collision.GetContact(0).normal * bounciness;
+            rigidbody2D.linearVelocity = collision.GetContact(0).normal * bounciness;
         }
     }
 

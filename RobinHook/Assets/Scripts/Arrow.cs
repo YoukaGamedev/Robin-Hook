@@ -20,7 +20,7 @@ public class Arrow : MonoBehaviour
 
         dir.Normalize();
 
-        rb2D.velocity = dir * speed;
+        rb2D.linearVelocity = dir * speed;
         transform.right = dir;
     }
 
@@ -29,7 +29,7 @@ public class Arrow : MonoBehaviour
         if (collision.tag == "Enemy")
         {
             transform.SetParent(collision.transform);
-            rb2D.velocity = Vector2.zero;
+            rb2D.linearVelocity = Vector2.zero;
 
             GameManager.instance.enemies.Remove(collision.transform);
             collision.tag = "Dead";

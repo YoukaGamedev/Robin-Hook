@@ -68,12 +68,13 @@ public class GameManager : MonoBehaviour
         StartCoroutine(WonActions());
 
         confetti.Play();
-    } 
+    }
 
     public void PlayerLost()
     {
         player.gameObject.GetComponent<Collider2D>().enabled = false;
         LevelLoader.instance.LoadLevel(level);
+        ScoreManagerGINVO.Instance.SubmitPlayerScore(level);
     }
 
     IEnumerator WonActions()
@@ -108,16 +109,16 @@ public class GameManager : MonoBehaviour
         return closest;
     }
 
-    public void SkipLevel()
-    {
-        Advertisements.Instance.ShowRewardedVideo(SkipAfterAds);
-    }
+    // public void SkipLevel()
+    // {
+    //     Advertisements.Instance.ShowRewardedVideo(SkipAfterAds);
+    // }
 
-    private void SkipAfterAds(bool completed)
-    {
-        PlayerPrefs.SetInt("lastLevel", level + 1);
-        playerInput.SetActive(false);
+    // private void SkipAfterAds(bool completed)
+    // {
+    //     PlayerPrefs.SetInt("lastLevel", level + 1);
+    //     playerInput.SetActive(false);
 
-        LevelLoader.instance.LoadLevel(level);
-    }
+    //     LevelLoader.instance.LoadLevel(level);
+    // }
 }

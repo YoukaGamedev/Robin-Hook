@@ -1,11 +1,11 @@
 ﻿using UnityEngine;
-using TMPro; // sekarang dikenali
+using TMPro;
 
 public class UIManager : MonoBehaviour
 {
     public Sprite soundOn;
     public Sprite soundOff;
-    public GameObject pausePanel;
+    public GameObject pausePanel;   // digunakan sebagai main menu
     public GameObject gamePanel;
     public GameObject themesPanel;
     public TMP_Text currentLevel;
@@ -17,52 +17,64 @@ public class UIManager : MonoBehaviour
 
     private void Start()
     {
-        int currentLevelID = GameManager.instance.level;
+        // Coba ambil level dari GameManager (opsional, tidak wajib untuk main menu)
+        if (GameManager.instance != null)
+        {
+            int currentLevelID = GameManager.instance.level;
+            if (currentLevel != null)
+                currentLevel.text = currentLevelID.ToString();
+            if (nextLevel != null)
+                nextLevel.text = (currentLevelID + 1).ToString();
+        }
 
-        currentLevel.text = currentLevelID.ToString();
-        nextLevel.text = (currentLevelID + 1).ToString();
+        // Matikan semua panel selain pause (main menu)
+        if (gamePanel != null) gamePanel.SetActive(false);
+        if (themesPanel != null) themesPanel.SetActive(false);
+        if (unlockPanel != null) unlockPanel.SetActive(false);
 
-        if (showAnimation)
-            unlockPanel.SetActive(true);
-
+        // Tampilkan pause panel sebagai main menu
         Pause();
     }
 
     public void Pause()
     {
-        pausePanel.SetActive(true);
-        Time.timeScale = 0;
+        if (pausePanel != null)
+            pausePanel.SetActive(true);
+        Time.timeScale = 0; // hentikan waktu
     }
 
     public void Resume()
     {
-        pausePanel.SetActive(false);
-        Time.timeScale = 1;
+        if (pausePanel != null)
+            pausePanel.SetActive(false);
+        if (gamePanel != null)
+            gamePanel.SetActive(true);
+        Time.timeScale = 1; // lanjutkan waktu
     }
 
     public void OpenThemes()
     {
-        pausePanel.SetActive(false);
-        gamePanel.SetActive(false);
-        themesPanel.SetActive(true);
+        if (pausePanel != null)
+            pausePanel.SetActive(false);
+        if (gamePanel != null)
+            gamePanel.SetActive(false);
+        if (themesPanel != null)
+            themesPanel.SetActive(true);
     }
 
     public void CloseThemes()
     {
-        pausePanel.SetActive(true);
-        gamePanel.SetActive(true);
-        themesPanel.SetActive(false);
+        if (pausePanel != null)
+            pausePanel.SetActive(true);
+        if (gamePanel != null)
+            gamePanel.SetActive(true);
+        if (themesPanel != null)
+            themesPanel.SetActive(false);
     }
 
     public void SetSound()
     {
-        if (PlayerPrefs.GetString("sound", "true") == "true")
-        {
-            PlayerPrefs.SetString("sound", "false");
-        }
-        else
-        {
-            PlayerPrefs.SetString("sound", "true");
-        }
+        string current = PlayerPrefs.GetString("sound", "true");
+        PlayerPrefs.SetString("sound", current == "true" ? "false" : "true");
     }
 }
